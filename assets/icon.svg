@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="Live Charator icon">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2f62f5"/>
+      <stop offset="1" stop-color="#7c6cff"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="30" fill="url(#g)"/>
+  <path d="M64 28c-19.9 0-36 13.2-36 29.5 0 8.4 4.3 16 11.2 21.4L36 96l17.6-8.1c3.3.7 6.9 1.1 10.4 1.1 19.9 0 36-13.2 36-29.5S83.9 28 64 28z" fill="#fff"/>
+  <circle cx="49" cy="58" r="5" fill="#2f62f5"/>
+  <circle cx="64" cy="58" r="5" fill="#2f62f5"/>
+  <circle cx="79" cy="58" r="5" fill="#2f62f5"/>
+</svg>

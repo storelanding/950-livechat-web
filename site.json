@@ -1,0 +1,41 @@
+{
+  "appName": "Live Charator",
+  "tagline": "",
+  "languages": ["en"],
+  "companyName": "PIXAI STUDIO",
+  "companyAddress": "",
+  "contactEmail": "pixaistudioai@outlook.com",
+  "dataCollected": "",
+  "thirdParties": ["Firebase Crashlytics", "Firebase Performance Monitoring", "Firebase Analytics", "Google Analytics", "Google AdMob", "AppLovin MAX"],
+  "noThirdParties": false,
+  "childrenDirected": false,
+  "hasSubscription": false,
+  "effectiveDate": "",
+  "accentColor": "",
+  "storeUrl": null,
+  "packageName": null,
+  "store": "Google Play",
+  "platform": "android",
+  "siteUrl": null,
+  "hosting": null,
+  "features": [
+    "AI chat with characters (text, quick reactions)",
+    "Character collection and switching",
+    "Home screen with Start chatting and shortcuts",
+    "Daily challenge quiz with coin rewards",
+    "Mini-games (Candy Match)",
+    "Shop: outfits and backgrounds",
+    "Live voice calls",
+    "Create your own AI characters",
+    "Memory of past conversations",
+    "Creator community"
+  ],
+  "images": [
+    {"file": "assets/img/screen-chat.jpg", "source": "PM upload (screenshot-01)", "feature": "AI chat"},
+    {"file": "assets/img/screen-characters.jpg", "source": "PM upload (screenshot-02)", "feature": "Character collection"},
+    {"file": "assets/img/screen-home.jpg", "source": "PM upload (screenshot-03)", "feature": "Home"},
+    {"file": "assets/img/screen-challenge.jpg", "source": "PM upload (screenshot-04)", "feature": "Daily challenge"},
+    {"file": "assets/img/screen-minigame.jpg", "source": "PM upload (screenshot-05)", "feature": "Mini-games"},
+    {"file": "assets/img/screen-shop.jpg", "source": "PM upload (screenshot-06)", "feature": "Shop"}
+  ]
+}
